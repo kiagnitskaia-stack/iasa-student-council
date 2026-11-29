@@ -39,7 +39,7 @@ export default async function HomePage() {
       <section className="section">
         <h2>Про що пишемо</h2>
         <ul className="topics">
-          {categories.map((category) => (
+          {[...new Set(categories)].map((category) => (
             <li key={category}>
               <Link href="/journal">{category}</Link>
             </li>

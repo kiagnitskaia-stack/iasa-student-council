@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t">
+  <title id="t">Обкладинка: Івенти</title>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0838FF"/>
+      <stop offset="0.5" stop-color="#7C828C"/>
+      <stop offset="1" stop-color="#FFD300"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#141414"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <g fill="none">
+    <ellipse cx="600" cy="315" rx="330" ry="96" transform="rotate(0 600 315)" stroke="url(#g)" stroke-width="12" opacity="1.00"/>
+    <line x1="750.0" y1="315.0" x2="840.0" y2="315.0" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="738.6" y1="372.4" x2="775.5" y2="387.7" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="706.1" y1="421.1" x2="769.7" y2="484.7" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="657.4" y1="453.6" x2="672.7" y2="490.5" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="600.0" y1="465.0" x2="600.0" y2="555.0" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="542.6" y1="453.6" x2="527.3" y2="490.5" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="493.9" y1="421.1" x2="430.3" y2="484.7" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="461.4" y1="372.4" x2="424.5" y2="387.7" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="450.0" y1="315.0" x2="360.0" y2="315.0" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="461.4" y1="257.6" x2="424.5" y2="242.3" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="493.9" y1="208.9" x2="430.3" y2="145.3" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="542.6" y1="176.4" x2="527.3" y2="139.5" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="600.0" y1="165.0" x2="600.0" y2="75.0" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="657.4" y1="176.4" x2="672.7" y2="139.5" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+    <line x1="706.1" y1="208.9" x2="769.7" y2="145.3" stroke="#FFD300" stroke-width="8" stroke-linecap="round" opacity="1"/>
+    <line x1="738.6" y1="257.6" x2="775.5" y2="242.3" stroke="#FFD300" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <circle cx="600" cy="315" r="18" fill="#FFD300"/>
+</svg>

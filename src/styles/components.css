@@ -1,0 +1,531 @@
+/* components.css — як виглядають окремі елементи */
+
+/* ---------- Логотип ---------- */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: inherit;
+}
+
+.brand img {
+  width: 44px;
+}
+
+/* «IASA» і «Student Council» одне під одним */
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-name strong {
+  font-family: var(--font-display), sans-serif;
+  font-size: 1.25rem;
+}
+
+.brand-name small {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+/* ---------- Меню в шапці та підвалі ---------- */
+
+.main-menu,
+.footer-menu {
+  display: flex;
+  gap: 2rem;
+}
+
+.main-menu a,
+.footer-menu a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Кнопка «Меню». На комп'ютері схована, на телефоні з'являється (див. внизу файлу) */
+.menu-button {
+  display: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* ---------- Кнопки ---------- */
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 24px;
+  border: 2px solid var(--color-yellow);
+  border-radius: 999px; /* повністю заокруглені краї */
+  background: var(--color-yellow);
+  color: var(--color-on-yellow);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-background);
+}
+
+/* Другорядна кнопка — без заливки, лише рамка */
+.button-outline {
+  background: transparent;
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+
+.button-outline:hover {
+  background: transparent;
+  border-color: var(--color-yellow);
+  color: var(--color-yellow);
+}
+
+/* ---------- Теми журналу на головній ---------- */
+
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.topics a {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.topics a:hover {
+  border-color: var(--color-yellow);
+}
+
+/* ---------- Картка статті ---------- */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.card:hover {
+  color: inherit; /* текст картки не жовтіє цілком... */
+}
+
+.card:hover h3 {
+  color: var(--color-yellow); /* ...жовтіє лише заголовок */
+}
+
+.card img {
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  margin-bottom: 1.25rem;
+}
+
+.card-category {
+  color: var(--color-yellow);
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card-summary {
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+.card-date {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+/* Велика картка на головній: обкладинка розтягується на всю висоту колонки */
+.latest-main .card {
+  height: 100%;
+}
+
+.latest-main .card img {
+  flex-grow: 1;
+  object-fit: cover;
+}
+
+.latest-main .card h3 {
+  font-size: 1.75rem;
+}
+
+/* ---------- Сторінка статті ---------- */
+
+/* Тема, дата і час читання в один рядок */
+.article-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  color: var(--color-text-muted);
+}
+
+.article-category {
+  color: var(--color-yellow);
+  font-weight: 500;
+}
+
+.article-cover {
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  margin-bottom: 2.5rem;
+}
+
+/* Блок про автора */
+.author {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 3rem;
+  padding: 24px;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+}
+
+/* Синій кружечок з ініціалами */
+.author-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-blue);
+  font-family: var(--font-display), sans-serif;
+  font-weight: 600;
+}
+
+/* Фото автора замість кружечка з ініціалами */
+.author-photo {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Сторінка автора: велике фото ліворуч, ім'я й контакти праворуч */
+.author-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.author-photo-large {
+  width: 112px;
+  height: 112px;
+  font-size: 2rem;
+}
+
+.author-header h1 {
+  font-size: 2.5rem;
+}
+
+.author-role {
+  color: var(--color-text-muted);
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 3rem;
+  font-weight: 500;
+}
+
+/* ---------- Про студраду ---------- */
+
+.mission {
+  font-family: var(--font-display), sans-serif;
+  font-size: 2.25rem;
+  font-weight: 500;
+  line-height: 1.2;
+  max-width: 34ch;
+}
+
+.departments li {
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--color-blue);
+}
+
+.departments h3 {
+  margin-bottom: 8px;
+}
+
+.departments p {
+  color: var(--color-text-muted);
+}
+
+/* ---------- Контакти ---------- */
+
+.contact-links li {
+  padding: 20px 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.contact-links span {
+  display: block;
+  color: var(--color-text-muted);
+}
+
+.contact-links a {
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+/* ---------- Форма ---------- */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* кнопка не розтягується на всю ширину */
+  gap: 1.5rem;
+}
+
+.field {
+  width: 100%;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--color-field);
+  border: 1px solid #3a3a3a;
+  border-radius: 6px;
+}
+
+/* Поле, в якому зараз курсор */
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--color-yellow);
+  outline: none;
+}
+
+/* Поле з помилкою: червона рамка (клас has-error додає ContactForm.tsx) */
+.field input.has-error,
+.field textarea.has-error {
+  border-color: var(--color-error);
+}
+
+/* Текст помилки під полем */
+.field-error {
+  margin-top: 6px;
+  color: var(--color-error);
+  font-size: 0.875rem;
+}
+
+/* Повідомлення про успіх */
+.form-success {
+  color: var(--color-yellow);
+  font-weight: 500;
+}
+
+/* Кнопка, яка виглядає як посилання (перемикач «Вхід / Реєстрація») */
+.link-button {
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link-button:hover {
+  color: var(--color-yellow);
+}
+
+.auth-box {
+  max-width: 28rem;
+}
+
+.auth-box h2 {
+  margin-bottom: 1.5rem;
+}
+
+/* ---------- Журнал: пошук і фільтр ---------- */
+
+.journal-tools {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.journal-tools .field {
+  max-width: 26rem;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-button {
+  padding: 10px 20px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filter-button:hover {
+  border-color: var(--color-yellow);
+}
+
+/* Вибрана категорія */
+.filter-button.is-active {
+  background: var(--color-yellow);
+  border-color: var(--color-yellow);
+  color: var(--color-on-yellow);
+}
+
+.empty-list {
+  padding: 2rem 0;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Додаткові елементи, які створює JavaScript ---------- */
+
+/* Пункт меню: на нього наведено мишу, або ми зараз на цій сторінці.
+   Класи is-hovered та is-current додає Header.tsx. */
+.main-menu a.is-hovered,
+.main-menu a.is-current {
+  color: var(--color-yellow);
+}
+
+.page-tip {
+  margin-top: 4rem;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.show-more-content {
+  margin-top: 1.5rem;
+}
+
+/* ---------- Акаунт у шапці ---------- */
+
+.account {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.account-email {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+/* Профіль і адмінка */
+.profile-box dl {
+  margin-bottom: 2rem;
+}
+
+.profile-box dt {
+  color: var(--color-text-muted);
+}
+
+.profile-box dd {
+  margin-bottom: 1rem;
+  font-size: 1.125rem;
+}
+
+.profile-links {
+  margin-bottom: 2rem;
+}
+
+.messages li {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--color-line);
+}
+
+.message-meta {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.account-logout {
+  font-weight: 500;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ---------- Підвал: дата й кнопка теми ---------- */
+
+.footer-date {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.theme-button {
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.theme-button:hover {
+  color: var(--color-yellow);
+}
+
+/* ---------- Телефон ---------- */
+
+@media (max-width: 800px) {
+  .menu-button {
+    display: block;
+  }
+
+  /* Меню в шапці сховане і випадає під нею, коли натиснули «Меню» */
+  .main-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 16px 24px;
+    background: var(--color-background);
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .main-menu.is-open {
+    display: flex;
+  }
+
+  .main-menu a {
+    display: block;
+    padding: 14px 0;
+    font-family: var(--font-display), sans-serif;
+    font-size: 1.5rem;
+  }
+
+  .mission {
+    font-size: 1.5rem;
+  }
+}
